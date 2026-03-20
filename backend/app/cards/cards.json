@@ -1,0 +1,154 @@
+{
+  "cards": [
+    {
+      "id": "mercenaries",
+      "name": "Наемники",
+      "type": "attack",
+      "count": 4,
+      "effect": { "type": "strength_bonus", "amount": 1 }
+    },
+    {
+      "id": "siege_tower",
+      "name": "Осадная башня",
+      "type": "attack",
+      "count": 4,
+      "effect": { "type": "strength_bonus", "amount": 2 }
+    },
+    {
+      "id": "squires",
+      "name": "Оруженосцы",
+      "type": "attack",
+      "count": 4,
+      "effect": { "type": "hand_max_bonus", "amount": 1 }
+    },
+    {
+      "id": "sudden_attack",
+      "name": "Внезапная атака",
+      "type": "attack",
+      "count": 4,
+      "effect": { "type": "dice_choose_one", "diceCount": 2, "mode": "max" }
+    },
+    {
+      "id": "raiders",
+      "name": "Разорители",
+      "type": "attack",
+      "count": 4,
+      "effect": { "type": "token_steal_bonus_on_win", "bonus": 1 }
+    },
+    {
+      "id": "commander",
+      "name": "Полководец",
+      "type": "attack",
+      "count": 2,
+      "effect": { "type": "extra_attack_on_attacker_lose", "count": 1 }
+    },
+    {
+      "id": "reorganization",
+      "name": "Перегруппировка",
+      "type": "attack",
+      "count": 2,
+      "effect": { "type": "swap_dice_on_one", "dieValue": 1 }
+    },
+
+    {
+      "id": "militia",
+      "name": "Ополчение",
+      "type": "defense",
+      "count": 4,
+      "effect": { "type": "strength_bonus", "amount": 1 }
+    },
+    {
+      "id": "watchtower",
+      "name": "Дозорная башня",
+      "type": "defense",
+      "count": 4,
+      "effect": { "type": "strength_bonus", "amount": 2 }
+    },
+    {
+      "id": "supplies",
+      "name": "Склад припасов",
+      "type": "defense",
+      "count": 4,
+      "effect": { "type": "hand_max_bonus", "amount": 1 }
+    },
+    {
+      "id": "good_defense",
+      "name": "Хорошая оборона",
+      "type": "defense",
+      "count": 4,
+      "effect": { "type": "dice_choose_one", "diceCount": 2, "mode": "max" }
+    },
+    {
+      "id": "cache",
+      "name": "Схрон",
+      "type": "defense",
+      "count": 4,
+      "effect": { "type": "token_steal_reduce_on_attacker_win", "reduce": 1 }
+    },
+    {
+      "id": "defender_bonus_token",
+      "name": "[Без названия]",
+      "type": "defense",
+      "count": 2,
+      "effect": { "type": "token_on_defender_win", "maxPerCombat": 1, "amount": 1 }
+    },
+    {
+      "id": "leader",
+      "name": "Вождь",
+      "type": "defense",
+      "count": 2,
+      "effect": { "type": "defender_wins_on_tie" }
+    },
+
+    {
+      "id": "plan_b",
+      "name": "План Б",
+      "type": "ability",
+      "count": 2,
+      "effect": { "type": "reroll_die" }
+    },
+    {
+      "id": "nonstandard_tactics",
+      "name": "Нестандартная тактика",
+      "type": "ability",
+      "count": 2,
+      "effect": { "type": "victory_smaller_wins" }
+    },
+    {
+      "id": "exhaustion",
+      "name": "Истощение",
+      "type": "ability",
+      "count": 2,
+      "effect": { "type": "strength_delta", "delta": -1 }
+    },
+    {
+      "id": "adaptation",
+      "name": "Адаптация",
+      "type": "ability",
+      "count": 2,
+      "effect": { "type": "adaptation_remove_last" }
+    },
+    {
+      "id": "disgrace",
+      "name": "Разгром",
+      "type": "ability",
+      "count": 2,
+      "effect": { "type": "lose_cards_penalty", "amount": 2 }
+    },
+    {
+      "id": "reinforcement",
+      "name": "Подкрепление",
+      "type": "ability",
+      "count": 2,
+      "effect": { "type": "draw_cards", "amount": 2 }
+    },
+    {
+      "id": "hope_miracle",
+      "name": "Надежда на чудо",
+      "type": "ability",
+      "count": 2,
+      "effect": { "type": "hope_from_discard" }
+    }
+  ]
+}
+
